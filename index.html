@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VW Beetle & Volkswagen Parts — VW Parts Shop</title>
+  <meta name="description" content="VW Volkswagen parts — genuine and aftermarket parts for Beetle and other VW models. Contact: +44 7492763856" />
+  <meta name="theme-color" content="#0b3d91"/>
+  <style>
+
+    :root{
+      --accent:#0b3d91; /* vw blue */
+      --muted:#666;
+      --card:#fff;
+      --bg:#f6f8fb;
+      --maxw:1100px;
+      --radius:12px;
+      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+    animation: bgslide 10s infinite;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+  @keyframes bgslide{
+    0% {background-image: url("engine.jpg");}
+    33%{background-image: url("fender.jpg");}
+    66%{background-image: url("lights.jpg");}
+    100%{background-image: url("gear.jpg");}
+  }
+    .container{max-width:var(--maxw);margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0d6efd);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    h1{margin:0;font-size:1.4rem}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+
+    /* hero */
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:18px}
+    .card{background:var(--card);border-radius:var(--radius);padding:18px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    .cta{display:flex;gap:10px;margin-top:12px}
+    .btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-ghost{background:transparent;border:1px solid #dfe7f8;color:var(--accent)}
+
+    /* product list */
+    .products{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:18px}
+    .product{display:flex;flex-direction:column;gap:8px}
+    .product img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+    .price{font-weight:700}
+
+    /* trust row */
+    .trust{display:flex;gap:14px;align-items:center;margin-top:14px;color:var(--muted);font-size:0.95rem}
+    .trust .pill{background:#eef3ff;padding:8px 12px;border-radius:999px}
+
+    footer{margin-top:26px;text-align:center;color:var(--muted);font-size:0.9rem}
+
+    /* contact panel */
+    .contact{display:flex;flex-direction:column;gap:8px}
+    .contact a{color:var(--accent);text-decoration:none;font-weight:700}
+
+    /* gallery */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+    .gallery img{width:100%;height:80px;object-fit:cover;border-radius:8px}
+
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .hero .card:last-child{order:-1}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">VW</div>
+        <div>
+          <h1>VW Parts Shop</h1>
+          <p class="lead">Genuine & quality aftermarket VW parts — Beetle, Golf, Passat & more</p>
+        </div>
+      </div>
+      <div style="margin-left:auto;text-align:right">
+        <div style="font-size:0.9rem;color:var(--muted)">Call / WhatsApp</div>
+        <div style="font-weight:700">+44 7492763856</div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h2 style="margin:0 0 8px">Find the part you need — fast</h2>
+        <p style="margin:0;color:var(--muted)">Search by part name, VW model, or part number. We ship internationally and offer returns within 14 days.</p>
+
+        <div style="margin-top:14px">
+          <label for="search" style="display:block;margin-bottom:8px;color:var(--muted)">Search parts</label>
+          <div style="display:flex;gap:8px">
+            <input id="search" placeholder="e.g. Beetle tail light, 1J0 941 415" style="flex:1;padding:10px;border-radius:10px;border:1px solid #e6eefc" />
+            <button class="btn btn-primary" onclick="searchParts()">Search</button>
+          </div>
+        </div>
+
+        <div class="products" id="product-list" aria-live="polite">
+          <!-- product items injected by JS -->
+        </div>
+
+        <div class="trust">
+          <div class="pill">Fast shipping</div>
+          <div class="pill">Secure payment</div>
+          <div class="pill">14-day return</div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin:0 0 8px">Contact & Trust</h3>
+        <div class="contact">
+          <div>Phone / WhatsApp: <a href="tel:+447492763856">+44 7492763856</a></div>
+          <div>Facebook page: <a href="https://www.facebook.com/profile.php?id=61583703010315" target="_blank" rel="noopener">Visit our page</a></div>
+          <div>Email: <a href="mailto:aarondexter277@gmail.com">aarondexter277@gmail.com</a></div>
+        </div>
+
+        <div style="margin-top:12px">
+          <strong>Popular categories</strong>
+          <ul style="padding-left:18px;margin:8px 0;color:var(--muted)">
+            <li>Lights & indicators</li>
+            <li>Brakes & calipers</li>
+            <li>Engine & filters</li>
+            <li>Interior trims</li>
+          </ul>
+        </div>
+
+        <div style="margin-top:12px">
+          <strong>Gallery</strong>
+          <div class="gallery">
+            <img src="engine.jpg" alt="car part"/>
+            <img src="wheel.jpg" alt="wheel"/>
+            <img src="lights.jpg" alt="engine"/>
+          </div>
+        </div>
+
+        <div style="margin-top:14px">
+          <button class="btn btn-primary" onclick="window.location.href='mailto:info@vwpartsshop.example'">Request a quote</button>
+          <button class="btn btn-ghost" onclick="openWhatsApp()">Message on WhatsApp</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h3 style="margin-top:0">Why buy from us</h3>
+      <ul style="color:var(--muted)">
+        <li>Quality inspected parts — aftermarket and OEM options</li>
+        <li>Clear returns and warranty policy</li>
+        <li>Friendly support via WhatsApp and Facebook</li>
+      </ul>
+    </section>
+
+    <footer>
+      © <span id="year"></span> VW Parts Shop — Contact: +44 7492763856
+    </footer>
+  </div>
+
+  <script>
+    // small demo dataset — replace with your real products or connect to backend
+    const PRODUCTS = [
+      {id:1,
+        title:'Gear break',
+         price:'£35.00',
+         img:"gear.jpg",
+         description:"cool product for sale"
+        },
+      {id:2,
+        title:'Fender',
+         price:'£400.00',
+         img:"fender.jpg",
+         description:"67 front drivers fender.has headlight"
+        },
+      {id:3,
+        title:'Crankshaft', 
+        price:'£300',
+        img:"crankshaft.jpg",
+        description:"high quality crankshaft designed for strong,stable engine rotatio and improved performance"
+    },
+      {id:4,
+        title:'Nos screw', 
+        price:'£100',
+        img:"screw.jpg",
+        description:"screw terminal dashboard switches from the 50ies,with 356 style knobs.",
+    },
+       {id:5,
+        title:'windows',
+        price:'£300',
+        img:"split.webp",
+        description:"pair of beetle porthole windows fits all Bettles original vw part see the photos+pair of new rubbers"
+       }, 
+    ];
+
+    function renderProducts(list){
+      const wrap = document.getElementById('product-list');
+      wrap.innerHTML = '';
+      list.forEach(p=>{
+        const el = document.createElement('div'); el.className='product card';
+        el.innerHTML = `
+          <img src="${p.img}" alt="${p.title}" />
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:700">${p.title}</div>
+
+              <div
+              style="margin-top:6px;
+              font-size:0.85rem;
+              color:#444">${p.description || ''}
+              </div>
+            
+            <div style="text-align:right">
+              <div class="price">${p.price}</div>
+              <button class="btn btn-ghost" style="margin-top:8px" onclick="inquiry(${p.id})">Enquire</button>
+            </div>
+          </div>
+        `;
+        wrap.appendChild(el);
+      });
+    }
+
+    function searchParts(){
+      const q = document.getElementById('search').value.trim().toLowerCase();
+      if(!q){ renderProducts(PRODUCTS); return; }
+      const filtered = PRODUCTS.filter(p=> (p.title + ' '+ (p.id)).toLowerCase().includes(q));
+      renderProducts(filtered);
+    }
+
+    function inquiry(id){
+      const p = PRODUCTS.find(x=>x.id===id);
+      const message = encodeURIComponent(`Hi, I'm interested in ${p.title} (Part #${p.id}). Is it available?`);
+      window.open(`https://wa.me/447492763856?text=${message}`,'_blank');
+    }
+
+    function openWhatsApp(){
+      window.open('https://wa.me/447492763856','_blank');
+    }
+
+    // init
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderProducts(PRODUCTS);
+  </script>
+</body>
+</html>
